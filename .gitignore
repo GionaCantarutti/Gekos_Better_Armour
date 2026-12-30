@@ -1,0 +1,19 @@
+# Build output
+bin/
+obj/
+
+# Release archives and notes
+/dist/
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.user
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
